@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亭亭伍夜天_城市夜生活品牌_亭亭伍夜天夜读与夜间体验</title>
+<meta name="description" content="亭亭伍夜天是专注城市夜间生活方式与夜读文化的品牌，提供夜间选物、夜读指南、夜间路线与活动资讯，让每一个夜晚有内容可留。">
+<meta name="keywords" content="亭亭伍夜天,夜生活方式,夜读文化,夜间选物,城市夜游">
+<meta property="og:title" content="亭亭伍夜天_城市夜生活品牌">
+<meta property="og:description" content="亭亭伍夜天以夜间选物、夜读指南与城市夜间路线，构建有温度的夜晚生活。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141a2b;
+  --ink-soft:#3a4360;
+  --bg:#f3f5fa;
+  --card:#ffffff;
+  --line:#dde3ef;
+  --brand:#2f4fd8;
+  --brand-dark:#1d34a6;
+  --accent:#e8674a;
+  --muted:#6b7590;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,26,43,.08);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,245,250,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.08em;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(232,103,74,.18)}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink)}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{color:var(--ink-soft);font-size:.95rem;font-weight:600;padding:.35rem 0;position:relative}
+nav a:hover,nav a:focus{color:var(--brand);text-decoration:none}
+nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand);transition:width .25s ease}
+nav a:hover::after,nav a:focus::after{width:100%}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#141a2b 0%,#22306b 52%,#2f4fd8 100%);
+  color:#eef1fa;
+  padding:clamp(3rem,8vw,5.5rem) 0 clamp(3.5rem,8vw,6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(232,103,74,.36),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.28em;color:#9fb2ff;border:1px solid rgba(159,178,255,.45);border-radius:999px;padding:.28rem .9rem;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:#ffb9a4}
+.hero p.lead{color:#c8d1ea;font-size:1.02rem;max-width:44ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#34140c}
+.btn-primary:hover{background:#f47c60;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,103,74,.35);text-decoration:none;color:#26100a}
+.btn-ghost{background:transparent;color:#eef1fa;border-color:rgba(238,241,250,.45)}
+.btn-ghost:hover{background:rgba(238,241,250,.12);text-decoration:none;color:#fff;transform:translateY(-2px)}
+.hero-visual{border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(4,8,22,.5);border:1px solid rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffb9a4}
+.hero-stats div span{font-size:.82rem;color:#9fb2ff}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .tag{font-size:.78rem;letter-spacing:.22em;color:var(--brand);font-weight:700;display:block;margin-bottom:.5rem}
+h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.35;margin:0 0 .7rem;font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:700}
+.sec-head p{color:var(--muted);margin:0}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 38px rgba(20,26,43,.14);border-color:#c7d2ee}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:#e8edf8}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.meta{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.pill{display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .62rem;border-radius:999px;background:#e9eefc;color:var(--brand-dark);align-self:flex-start}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.42rem 1.05rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+#searchInput{
+  width:100%;max-width:320px;padding:.6rem .95rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:var(--card);color:var(--ink);margin-bottom:1rem;
+}
+#searchInput::placeholder{color:#98a1b8}
+.empty{display:none;color:var(--muted);font-size:.92rem;padding:1rem 0}
+
+/* Feature list */
+.feature{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.feature-item .num{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.14em}
+.feature-item p{font-size:.9rem;color:var(--ink-soft);margin:.4rem 0 0}
+
+/* Split band */
+.band{background:linear-gradient(120deg,#e9eefc,#f7f9ff);border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;margin:1rem 0 0;color:var(--ink-soft);font-size:.94rem}
+.split li{margin-bottom:.5rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid #d5ddf2}
+.timeline-item{position:relative;padding:0 0 1.7rem .4rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.42rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.timeline-item h3{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.timeline-item p{font-size:.93rem;color:var(--ink-soft);margin:.35rem 0 0}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#eef2fd;border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:999px;padding:.18rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--brand);background:#e2e9fb}
+.like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#34140c}
+
+/* FAQ */
+details.faq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;margin-bottom:.75rem;box-shadow:var(--shadow)}
+details.faq[open]{border-color:#c3d0f0}
+details.faq summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#1d34a6,#2f4fd8 60%,#3f68f0);color:#eef1fa;border-radius:24px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.6rem}
+.cta p{color:#c8d1ea;margin:0 0 1.3rem;font-size:.96rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input,.cta-form select{
+  width:100%;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c1cde8}
+.cta-form select option{color:#141a2b}
+.cta-form button{background:var(--accent);color:#34140c;border:none;border-radius:12px;padding:.8rem;font-weight:800;cursor:pointer;font-size:.95rem;transition:.2s}
+.cta-form button:hover{background:#f9856a}
+.msg{font-size:.85rem;color:#ffd0c2;min-height:1.2em}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#141a2b;color:#f3f5fa;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+footer.site{background:#0f1424;color:#a9b4cf;padding:3rem 0 1.6rem;margin-top:2rem}
+footer.site h4{color:#eef1fa;font-size:.95rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-grid a{color:#a9b4cf}
+.foot-grid a:hover{color:#fff}
+.foot-logo{font-size:1.1rem;font-weight:800;color:#fff;letter-spacing:.08em;margin-bottom:.7rem;display:block}
+footer.site p{font-size:.86rem;margin:0 0 .8rem;max-width:36ch}
+.copy{border-top:1px solid #232a42;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;z-index:70;
+  box-shadow:0 8px 22px rgba(47,79,216,.4);transition:background .2s;
+}
+#toTop:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{display:none;width:100%}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem;padding:.7rem 0 .4rem;border-top:1px solid var(--line);margin-top:.6rem}
+  nav ul a{display:block;padding:.55rem .2rem;font-size:.98rem}
+  .navbar{flex-wrap:wrap}
+  .grid-3,.grid-2,.feature,.split,.cta{grid-template-columns:1fr}
+  .timeline{padding-left:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.3rem}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"亭亭伍夜天",
+  "description":"亭亭伍夜天是专注城市夜间生活方式与夜读文化的品牌，提供夜间选物、夜读指南、夜间路线与活动资讯。",
+  "url":"https://www.tingtingwuyetian.example/",
+  "logo":"https://www.tingtingwuyetian.example/logo.png",
+  "sameAs":["https://www.instagram.com/tingtingwuyetian"],
+  "foundingDate":"2019-09-05",
+  "areaServed":"中国"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亭亭伍夜天",
+  "url":"https://www.tingtingwuyetian.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tingtingwuyetian.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="亭亭伍夜天 首页"><span class="dot" aria-hidden="true"></span>亭亭伍夜天</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#objects">夜间选物</a></li>
+        <li><a href="#reading">夜读指南</a></li>
+        <li><a href="#routes">夜间路线</a></li>
+        <li><a href="#news">夜间资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">TING TING · 夜间生活方式</span>
+      <h1>亭亭伍夜天，让每一个<em>夜晚</em>都有内容可留</h1>
+      <p class="lead">亭亭伍夜天把夜晚当作一种需要被认真对待的生活方式。我们挑选适合夜间使用的器物，整理可读的夜读清单，规划可以真正走完的城市夜间路线。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#objects">浏览夜间选物</a>
+        <a class="btn btn-ghost" href="#reading">查看夜读指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6 年</strong><span>夜间内容积累</span></div>
+        <div><strong>180+</strong><span>夜间选物评测</span></div>
+        <div><strong>42 条</strong><span>城市夜间路线</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="亭亭伍夜天夜间生活方式主题夜景，星空与安静的城市屋檐" width="900" height="640" loading="eager">
+    </div>
+  </div>
+</section>
+
+<section id="brand">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">BRAND · 品牌理念</span>
+      <h2>亭亭伍夜天：把夜晚还给自己</h2>
+      <p>从 2019 年第一次在旧书摊点起一盏小灯开始，亭亭伍夜天一直在做同一件事——让夜里的时间变得具体、可感、可反复使用。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜间桌面照片，台灯照亮翻开的书页" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">起点</span>
+          <h3>一盏灯与一张小桌</h3>
+          <p>亭亭伍夜天相信夜生活不等于喧闹。夜里最珍贵的，是一盏不刺眼的灯、一张能摊开书的桌子，以及不被打扰的四十分钟。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜读场景，夜间打开的书籍与暖色灯光" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">夜读</span>
+          <h3>夜读不是加班的延长线</h3>
+          <p>我们把夜读定义为主动选择的阅读时间。亭亭伍夜天的夜读清单按字数与节奏分级，从十五分钟到两小时，都能找到合适的入口。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天城市夜间路线，夜晚街道与路灯" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">路线</span>
+          <h3>夜路要能走完</h3>
+          <p>亭亭伍夜天规划路线时先问三个问题：能不能步行完成、沿途有没有可以停下来的地方、末班车之前能不能回到出发点。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">METHOD · 我们的方法</span>
+      <h2>亭亭伍夜天的四条筛选标准</h2>
+      <p>每一件进入亭亭伍夜天选物清单的物品，都要经过四道检验，这些标准同样适用于我们的路线与清单。</p>
+    </div>
+    <div class="feature">
+      <div class="feature-item">
+        <span class="num">01</span>
+        <h3>不刺眼</h3>
+        <p>夜间使用的光源与屏幕亮度必须可以调低，色温偏暖，避免把卧室或书桌变成第二间办公室。</p>
+      </div>
+      <div class="feature-item">
+        <span class="num">02</span>
+        <h3>不吵人</h3>
+        <p>操作声、提示音、开关回弹都必须克制。亭亭伍夜天实测时会关掉所有环境声，只听物品本身的声音。</p>
+      </div>
+      <div class="feature-item">
+        <span class="num">03</span>
+        <h3>能收手</h3>
+        <p>使用完成后可以在三十秒内收好，不留下难以清理的零件，也不要求专程寻找收纳空间。</p>
+      </div>
+      <div class="feature-item">
+        <span class="num">04</span>
+        <h3>可重复</h3>
+        <p>一件夜间器物是否值得推荐，取决于它能否被稳定地使用一整年，而不是只在第一次体验时好看。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="objects">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">OBJECTS · 夜间选物</span>
+      <h2>亭亭伍夜天夜间选物清单</h2>
+      <p>按使用场景筛选，也可以直接输入关键词查找。每一件都附有夜间实测备注，方便判断是否适合你的夜晚。</p>
+    </div>
+    <div class="filters" role="group" aria-label="选物分类筛选">
+      <button class="chip" aria-pressed="true" data-cat="all">全部</button>
+      <button class="chip" aria-pressed="false" data-cat="light">灯具光源</button>
+      <button class="chip" aria-pressed="false" data-cat="read">夜读用具</button>
+      <button class="chip" aria-pressed="false" data-cat="sound">静音小物</button>
+      <button class="chip" aria-pressed="false" data-cat="walk">出行配件</button>
+    </div>
+    <label for="searchInput" class="meta">搜索选物名称或标签</label>
+    <input id="searchInput" type="search" placeholder="例如：台灯、书签、耳塞" autocomplete="off">
+    <div class="grid grid-3" id="objectGrid">
+      <article class="card" data-cat="light" data-k="台灯 暖光 调光 书桌">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天推荐的可调光暖色夜读台灯" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">灯具光源</span>
+          <h3>低亮度暖光台灯</h3>
+          <p>最低档位只需要照亮一页纸的范围，灯罩内侧做了柔化，直视时不刺眼。夜间实测：读到一半起身倒水，回到桌前眼睛无需重新适应。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="read" data-k="书签 夜读 金属 页码">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜读用具，金属书签夹在书页中" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">夜读用具</span>
+          <h3>磁吸书签与页码夹</h3>
+          <p>轻到几乎感觉不到重量，合上书时不会滑落。适合同时读两三本书的人，靠位置与颜色就能分出进度。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="sound" data-k="耳塞 静音 睡眠 降噪">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天静音小物，夜间使用的降噪耳塞" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">静音小物</span>
+          <h3>低回弹降噪耳塞</h3>
+          <p>慢回弹材质贴合耳道，翻身时不会有明显异物感。亭亭伍夜天夜间实测中，这是对合租、临街住户最实用的一件。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="read" data-k="阅读架 夜读 桌面 懒人">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜读用的折叠阅读架与书本" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">夜读用具</span>
+          <h3>折叠阅读支架</h3>
+          <p>收起来只有一本书的厚度，展开能做三档角度。夜里单手扶书容易疲劳，支架能让阅读姿势更轻松，也方便做笔记。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="walk" data-k="夜跑 反光 夹灯 出行">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜间出行配件，夜跑反光夹灯" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">出行配件</span>
+          <h3>背夹式反光警示灯</h3>
+          <p>亮度足够让机动车提前发现，又不至于晃到同路人。夜间散步、夜跑、骑行都能用，夹在背包或衣摆上都稳。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="light" data-k="小夜灯 感应 走廊 起夜">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天走廊感应小夜灯，夜间低亮度照明" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">灯具光源</span>
+          <h3>走廊感应小夜灯</h3>
+          <p>夜里起夜时自动亮到刚刚能看清地面的程度，三十秒后自动熄灭。亭亭伍夜天把它列进清单的理由很简单：它不打断睡意。</p>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip">没有匹配的亭亭伍夜天选物，换个关键词试试，或切换回「全部」。</p>
+  </div>
+</section>
+
+<section id="reading" class="band">
+  <div class="wrap split">
+    <div>
+      <span class="tag">READING · 夜读指南</span>
+      <h2>亭亭伍夜天夜读指南：从十五分钟开始</h2>
+      <p>很多人不是不想读书，而是不知道从哪里开始。亭亭伍夜天的夜读指南把阅读时长拆成几个可执行的档位，让夜晚的阅读不必靠意志力支撑。</p>
+      <ul>
+        <li><strong>十五分钟档：</strong>适合刚下班、精力有限时。选短篇或随笔，读完正好进入放松状态。</li>
+        <li><strong>四十分钟档：</strong>亭亭伍夜天最推荐的时长。足够读完一到两个完整章节，又不至于挤压睡眠。</li>
+        <li><strong>两小时档：</strong>适合周末或放假前的夜晚。需要提前准备灯光、饮水与坐姿，避免中途频繁起身。</li>
+        <li><strong>纸质与屏幕：</strong>如果只能选一种，我们更建议纸质。屏幕的蓝光与消息提示，是夜读最常见的两个中断源。</li>
+      </ul>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="亭亭伍夜天夜读指南配图，图书馆书架上排列整齐的书籍" width="900" height="640" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="routes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">ROUTES · 夜间路线</span>
+      <h2>亭亭伍夜天城市夜间路线</h2>
+      <p>路线不长，节奏不快，重点在于中途有地方可停。欢迎结合你所在的城市，按同样的逻辑自行替换沿途点位。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜间路线，傍晚城市天际线与夜灯" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">城市漫步</span>
+          <h3>四十分钟环线：旧街与河岸</h3>
+          <p>从地铁出口步行到旧街区，穿过两段有路灯的小巷，在河岸长椅停留十分钟，再沿主路回到出发点。全程地势平坦，夜间人流适中。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜间路线，夜晚的街灯与安静步道" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">夜间散步</span>
+          <h3>一小时慢走：公园外环</h3>
+          <p>公园外环光线均匀，是亭亭伍夜天最常走的路线。建议顺时针行进，后半段逆风较少；夜间九点后保留少量照明，注意结伴。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜间路线，夜晚咖啡店暖色橱窗" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">夜间停留点</span>
+          <h3>营业到深夜的书店与咖啡店</h3>
+          <p>亭亭伍夜天建议把停留点安排在路线中段，而不是结尾。这样可以在身体开始疲惫前坐下来，用二十分钟完成一次真正的休息。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="亭亭伍夜天夜间路线，城市夜晚灯光下的街道" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <span class="pill">安全提示</span>
+          <h3>末班车之前的返回安排</h3>
+          <p>规划路线时，亭亭伍夜天会先确认返程方式与时间，再决定路线长度。夜间出行，可靠的返回比沿途风景更重要。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">NEWS · 夜间资讯</span>
+      <h2>亭亭伍夜天夜间资讯时间线</h2>
+      <p>记录与夜晚有关的观察、活动与开箱，也欢迎你在下面点击「赞」表达偏好，我们会据此调整内容顺序。</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>2026 年 11 月 · 冬季夜读清单发布
+          <button class="like-btn" type="button" aria-pressed="false" data-like="12">👍 <span>12</span></button>
+        </h3>
+        <p>亭亭伍夜天整理了适合冬季夜晚的短篇清单，字数从三千到两万字不等，按阅读时长排序，方便下班后直接挑选。清单同时标注了适合的灯光亮度区间。</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2026 年 10 月 · 夜间路线新增两座城市
+          <button class="like-btn" type="button" aria-pressed="false" data-like="9">👍 <span>9</span></button>
+        </h3>
+        <p>亭亭伍夜天夜间路线栏目新增两条可步行完成的环线，均标注了沿途的照明条件与营业时间。每条路线都经过至少三次实地走查，确保时长与描述一致。</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2026 年 9 月 · 夜间选物实测：降噪耳塞横评
+          <button class="like-btn" type="button" aria-pressed="false" data-like="17">👍 <span>17</span></button>
+        </h3>
+        <p>在相同环境下对比了六款耳塞的压迫感、回弹速度与隔音表现。结论是回弹越慢越适合长时间佩戴，这一点比降噪数值更影响夜间体验。</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2026 年 8 月 · 亭亭伍夜天读者夜读打卡开启
+          <button class="like-btn" type="button" aria-pressed="false" data-like="14">👍 <span>14</span></button>
+        </h3>
+        <p>读者可以提交任意打卡页面链接，或现场描述当晚读到的段落。不要求打卡数、不公开排名，打卡页仅用于整理成期的夜间阅读日志。</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2026 年 7 月 · 夏季夜间出行安全提示
+          <button class="like-btn" type="button" aria-pressed="false" data-like="8">👍 <span>8</span></button>
+        </h3>
+        <p>夏季夜跑人数增加，亭亭伍夜天提醒优先选择有连续照明、无施工围挡的路段，并建议穿着带反光条的上装。安全提示与选物清单同步更新。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ · 常见问答</span>
+      <h2>关于亭亭伍夜天的常见问题</h2>
+      <p>点击问题展开答案。若还有其他疑问，可通过下方加入我们板块联系。</p>
+    </div>
+    <details class="faq">
+      <summary>亭亭伍夜天是什么品牌？</summary>
+      <p>亭亭伍夜天是一个聚焦城市夜间生活方式的内容与选物品牌，主要输出夜间选物评测、夜读指南、城市夜间路线与夜间资讯四大类内容。</p>
+    </details>
+    <details class="faq">
+      <summary>亭亭伍夜天的选物如何筛选？</summary>
+      <p>每件选物都要通过不刺眼、不吵人、能收手、可重复四条标准。我们更看重夜间实测表现，而不是参数表上的数字。</p>
+    </details>
+    <details class="faq">
+      <summary>夜读指南适合完全没有阅读习惯的人吗？</summary>
+      <p>适合。亭亭伍夜天夜读指南设置了十五分钟的最低档位，从短篇与随笔入手，读完就能获得完整的结束感，不需要依赖长期坚持。</p>
+    </details>
+    <details class="faq">
+      <summary>夜间路线可以在其他城市使用吗？</summary>
+      <p>可以参照同样的结构自行替换：确定返回方式与时间，选择照明均匀的路段，在中段安排一个可以坐下来的停留点，控制总时长在一小时左右。</p>
+    </details>
+    <details class="faq">
+      <summary>如何向亭亭伍夜天投稿或合作？</summary>
+      <p>在页面底部的加入我们板块留下邮箱与投稿方向即可。我们更倾向接收有具体场景、可复现的夜间体验记录。</p>
+    </details>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>加入亭亭伍夜晚信</h2>
+        <p>每两周一封，只发送与你选择的内容方向有关的信息：夜间选物上架、夜读清单更新、夜间路线与活动。</p>
+        <p style="margin-bottom:0;color:#9fb2ff;font-size:.88rem;">我们不会转售你的邮箱，也可以随时退订。</p>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <label for="subEmail" style="font-size:.85rem;color:#dbe3f7;">邮箱</label>
+        <input id="subEmail" type="email" placeholder="name@example.com" required>
+        <label for="subTopic" style="font-size:.85rem;color:#dbe3f7;">感兴趣的内容</label>
+        <select id="subTopic">
+          <option>夜间选物</option>
+          <option>夜读指南</option>
+          <option>城市夜间路线</option>
+          <option>夜间资讯</option>
+        </select>
+        <button type="submit">订阅亭亭伍夜天</button>
+        <span class="msg" id="subMsg" role="status" aria-live="polite"></span>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo">亭亭伍夜天</span>
+        <p>专注城市夜间生活方式与夜读文化的品牌，让每一个夜晚都有内容可留。内容与选物均为夜间实测记录。</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#objects">夜间选物</a></li>
+          <li><a href="#reading">夜读指南</a></li>
+          <li><a href="#routes">夜间路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">夜间资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@tingtingwuyetian.example</li>
+          <li>合作：brand@tingtingwuyetian.example</li>
+          <li>投稿方向：夜间体验记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 亭亭伍夜天 · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 选物分类筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#objectGrid .card');
+  var input=document.getElementById('searchInput');
+  var empty=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all'||card.dataset.cat===currentCat);
+      var text=(card.textContent+' '+card.dataset.k).toLowerCase();
+      var qOk=(q===''||text.indexOf(q)>-1);
+      var visible=catOk&&qOk;
+      card.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.like,10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent=base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent=base+1;
+        showToast('已赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var form=document.getElementById('subForm');
+  var email=document.getElementById('subEmail');
+  var msg=document.getElementById('subMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!v||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent='请输入有效的邮箱地址后再订阅。';
+      email.focus();
+      return;
+    }
+    msg.textContent='订阅成功，亭亭伍夜天的下一封夜信将发送到 '+v+'。';
+    form.reset();
+    showToast('订阅成功');
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(text){
+    toast.textContent=text;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.style.display=window.scrollY>500?'block':'none';
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
