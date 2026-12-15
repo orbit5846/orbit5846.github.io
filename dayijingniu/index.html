@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大一精牛榨取_大学新生体能训练_精牛计划训练营</title>
+<meta name="description" content="大一精牛榨取是面向大学新生的体能训练计划，围绕力量、耐力、饮食与作息，帮助新生科学榨取体能潜能，稳步完成精牛目标。">
+<meta name="keywords" content="大一精牛榨取,大学新生体能训练,精牛计划,新生力量训练">
+<link rel="canonical" href="https://www.jingniu-campus.example/">
+<meta property="og:title" content="大一精牛榨取_大学新生体能训练_精牛计划训练营">
+<meta property="og:description" content="面向大学新生的科学体能训练计划，涵盖力量、耐力、饮食与作息管理。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大一精牛榨取",
+  "url": "https://www.jingniu-campus.example/",
+  "description": "面向大学新生的体能提升品牌，专注精牛计划训练体系。",
+  "foundingDate": "2026-12-03",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://www.jingniu-campus.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#0f6e64;
+  --brand-2:#0b4f48;
+  --brand-soft:#e3f3f0;
+  --accent:#e0703a;
+  --accent-soft:#fdeee5;
+  --ink:#1d2a2a;
+  --ink-2:#3c4d4c;
+  --muted:#6b7c7a;
+  --line:#d9e4e2;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,60,55,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-2)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:92%;max-width:1180px;margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand-2);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-2)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);margin:4px auto;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 88% -10%,rgba(224,112,58,.16),transparent 60%),
+    radial-gradient(900px 480px at 2% 10%,rgba(15,110,100,.18),transparent 62%),
+    linear-gradient(180deg,#eef8f6,#f7fbfa);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .eyebrow{
+  display:inlineblock;display:inline-block;
+  background:var(--accent-soft);color:#a24718;
+  padding:.28rem .85rem;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);color:var(--brand-2);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,110,100,.26)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-2);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{font-size:.8rem;color:var(--muted);padding:.55rem .9rem;border-top:1px solid var(--line)}
+
+/* sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-alt{background:#fff}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2)}
+.kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .75rem;border-radius:8px;margin-bottom:.7rem;
+}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 12px rgba(15,60,55,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfded8}
+.card h3{color:var(--brand-2)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-2);font-weight:800;margin-bottom:.7rem;
+}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.65rem 1rem .65rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid rgba(15,110,100,.35);border-color:var(--brand)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.65}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+.plan-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.plan-card{display:flex;flex-direction:column;gap:.6rem}
+.plan-card .tag{font-size:.78rem;font-weight:700;color:#a24718;background:var(--accent-soft);padding:.2rem .6rem;border-radius:6px;align-self:flex-start}
+.plan-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted)}
+.like-btn,.fav-btn{display:inline-flex;align-items:center;gap:.35rem;font-size:.86rem;font-weight:700;color:var(--brand-2);padding:.28rem .6rem;border-radius:8px;transition:.2s}
+.like-btn:hover,.fav-btn:hover{background:var(--brand-soft)}
+.like-btn.is-liked{color:var(--accent)}
+.fav-btn.is-fav{color:var(--accent)}
+.plan-actions{display:flex;gap:.4rem}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:.8rem .95rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-2);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f3fbf9}
+td:first-child{font-weight:700;color:var(--brand-2);white-space:nowrap}
+
+/* timeline/story */
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.story{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.story img{aspect-ratio:16/10;object-fit:cover}
+.story-body{padding:1.1rem}
+.story-body h3{font-size:1.02rem}
+.story-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.6rem}
+.story-body .who{font-size:.82rem;color:var(--muted)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:.95rem 1.1rem;font-weight:700;color:var(--brand-2);font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{flex:0 0 auto;font-size:1.15rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-2),var(--brand));
+  color:#eaf6f4;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#cfe9e5;margin-bottom:0}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:.95rem}
+.cta-form input::placeholder{color:#bfe0db}
+.cta-form input:focus{outline:2px solid #fff;background:rgba(255,255,255,.2)}
+.cta-form button{background:var(--accent);color:#fff;padding:.75rem;border-radius:10px;font-weight:700}
+.cta-form button:hover{background:#c95f2c}
+.form-note{font-size:.8rem;color:#bfe0db}
+
+/* aside stats */
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;margin-top:1.6rem}
+.stat-row div strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat-row div span{font-size:.86rem;color:var(--muted)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(15,40,38,.55);
+  display:none;place-items:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.22);position:relative;
+}
+.modal-panel h3{color:var(--brand-2);margin-bottom:.6rem}
+.modal-close{position:absolute;top:.7rem;right:.8rem;width:36px;height:36px;border-radius:50%;background:var(--brand-soft);color:var(--brand-2);font-size:1.1rem}
+.modal-close:hover{background:#cfe9e5}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(15,110,100,.3);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* footer */
+.site-footer{background:#0c3f3a;color:#c9e4e0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#a9d6d0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a9d6d0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fc3bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.plan-list,.stories{grid-template-columns:repeat(2,1fr)}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .grid-3,.grid-2,.plan-list,.stories{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="大一精牛榨取 首页">
+      <span class="logo-mark" aria-hidden="true">精</span>大一精牛榨取
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#plan" class="is-active">精牛计划</a></li>
+        <li><a href="#training">训练模块</a></li>
+        <li><a href="#schedule">周课表</a></li>
+        <li><a href="#stories">新生案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 秋季学期 · 新生体能特训</span>
+        <h1 id="hero-title">大一精牛榨取，把新生的体能<em>挤到极致</em></h1>
+        <p class="lead">从高中到大学的第一个学期，是身体最容易松掉的阶段。大一精牛榨取用十二周时间，把力量、耐力、饮食和作息四项指标同时拉起来，让每一份体力都用在刀刃上，帮新生稳稳完成从零基础到精牛标准的过渡。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plan">查看精牛计划</a>
+          <a class="btn btn-ghost" href="#join">加入训练营</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 周</strong><span>完整周期</span></div>
+          <div><strong>4 大</strong><span>训练模块</span></div>
+          <div><strong>2.1 万</strong><span>新生参与</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="大学新生在操场进行大一精牛榨取体能训练，完成深蹲与冲刺组合动作" width="900" height="620" loading="eager">
+        <figcaption>新生体能训练现场：深蹲、冲刺与核心循环组合</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section class="section" id="plan" aria-labelledby="plan-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">核心技术</span>
+        <h2 id="plan-title">什么是大一精牛榨取</h2>
+        <p>很多新生一进校就发现，高中攒下的体能优势一个学期就散了。大一精牛榨取不是把人练废，而是一套可执行的榨取方法：先摸清体能底数，再用渐进负荷把力量、耐力、恢复能力逐层压实，让有限的时间产生最大产出。训练量按周递增，强度按状态回调，每一次榨取都有明确的维度与目标。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>底数评估</h3>
+          <p>入学后第一周完成握力、立定跳远、3000 米和一分钟俯卧撑四项基线测试，记录心跳恢复曲线。底数决定训练起点，避免“一刀切”式加量，也避免身体长期处在无效刺激区间。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>渐进榨取</h3>
+          <p>每周训练量提升不超过 12%，力量日与耐力日交替。训练并非越狠越好，关键在于让刺激落在临界点——能榨出进步，又不会把恢复空间挤没，这是精牛榨取最核心的一条原则。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>恢复优先</h3>
+          <p>睡眠、蛋白摄入与主动恢复三项指标纳入每日打卡。大一精牛榨取特别看重恢复，恢复得好，下一次榨取才有意义；没有恢复的堆量只是消耗，并不会转化成体能。</p>
+        </article>
+      </div>
+      <div class="stat-row">
+        <div><strong>84</strong><span>训练日 / 周期</span></div>
+        <div><strong>4.6%</strong><span>平均体脂下降</span></div>
+        <div><strong>32%</strong><span>3000 米成绩提升</span></div>
+        <div><strong>91%</strong><span>完成率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING MODULES + filter -->
+  <section class="section section-alt" id="training" aria-labelledby="training-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">训练模块</span>
+        <h2 id="training-title">四大模块，按课表自由组合</h2>
+        <p>每个模块对应一个明确的体能维度。新生可以根据自己的底数和课业节奏挑选训练包，点击标签筛选，也可以直接搜索模块名称快速定位。所有方案都不依赖复杂器械，宿舍、操场、健身房都能落地。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">搜索训练模块</label>
+          <input id="searchInput" type="search" placeholder="搜索模块，如：耐力、拉伸" autocomplete="off">
+        </div>
+        <div class="chips" id="filterChips" role="group" aria-label="按训练类别筛选">
+          <button class="chip is-on" data-cat="all">全部</button>
+          <button class="chip" data-cat="力量">力量</button>
+          <button class="chip" data-cat="耐力">耐力</button>
+          <button class="chip" data-cat="核心">核心</button>
+          <button class="chip" data-cat="恢复">恢复</button>
+          <button class="chip" data-cat="饮食">饮食</button>
+        </div>
+      </div>
+
+      <div class="plan-list" id="planList">
+        <article class="card plan-card" data-cat="力量" data-text="杠铃基础复合力量">
+          <span class="tag">力量</span>
+          <h3>杠铃基础复合</h3>
+          <p>深蹲、硬拉、卧推、推举四大复合动作，以 5×5 结构建立底层力量。动作标准优先于重量，前四周只练技术，第五周开始逐周加重。</p>
+          <div class="plan-meta">
+            <span>每周 2 次 · 60 分钟</span>
+            <div class="plan-actions">
+              <button class="like-btn" data-count="128" aria-label="点赞 杠铃基础复合">👍 <span>128</span></button>
+              <button class="fav-btn" aria-label="收藏 杠铃基础复合">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-cat="耐力" data-text="间歇冲刺跑 心肺耐力">
+          <span class="tag">耐力</span>
+          <h3>间歇冲刺跑</h3>
+          <p>400 米操场上的 200 米变速冲刺，搭配 90 秒走动恢复。六组起步，十二周后升至十组，心肺耐力提升最直观，也最能榨出意志力。</p>
+          <div class="plan-meta">
+            <span>每周 2 次 · 40 分钟</span>
+            <div class="plan-actions">
+              <button class="like-btn" data-count="96" aria-label="点赞 间歇冲刺跑">👍 <span>96</span></button>
+              <button class="fav-btn" aria-label="收藏 间歇冲刺跑">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-cat="核心" data-text="抗旋转核心训练 平板支撑">
+          <span class="tag">核心</span>
+          <h3>抗旋转核心训练</h3>
+          <p>平板支撑、侧桥、死虫、鸟狗四组动作循环，每组 40 秒。核心稳，力量才能传导，长时间的听课与自习也不再腰酸背痛。</p>
+          <div class="plan-meta">
+            <span>每周 3 次 · 20 分钟</span>
+            <div class="plan-actions">
+              <button class="like-btn" data-count="74" aria-label="点赞 抗旋转核心训练">👍 <span>74</span></button>
+              <button class="fav-btn" aria-label="收藏 抗旋转核心训练">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-cat="恢复" data-text="拉伸放松 主动恢复 泡沫轴">
+          <span class="tag">恢复</span>
+          <h3>拉伸与主动恢复</h3>
+          <p>训练后 15 分钟静态拉伸，配合泡沫轴放松小腿与大腿后侧。恢复日安排低强度快走，让心率保持在燃脂区间，不额外增加疲劳。</p>
+          <div class="plan-meta">
+            <span>每周 3 次 · 15 分钟</span>
+            <div class="plan-actions">
+              <button class="like-btn" data-count="58" aria-label="点赞 拉伸与主动恢复">👍 <span>58</span></button>
+              <button class="fav-btn" aria-label="收藏 拉伸与主动恢复">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-cat="饮食" data-text="食堂搭餐 蛋白质摄入 加餐">
+          <span class="tag">饮食</span>
+          <h3>食堂搭餐方案</h3>
+          <p>不额外购买昂贵补剂，只把食堂窗口吃明白：主食定量、蛋白加倍、蔬菜占半盘，训练后 40 分钟内完成一次加餐，蛋白摄入按体重计。</p>
+          <div class="plan-meta">
+            <span>每日执行 · 可记录</span>
+            <div class="plan-actions">
+              <button class="like-btn" data-count="63" aria-label="点赞 食堂搭餐方案">👍 <span>63</span></button>
+              <button class="fav-btn" aria-label="收藏 食堂搭餐方案">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-cat="力量" data-text="自重引体 徒手力量 宿舍训练">
+          <span class="tag">力量</span>
+          <h3>宿舍徒手力量</h3>
+          <p>引体向上、俯卧撑、单腿蹲的进阶体系，没有健身房也能练。从 5 次到 15 次，逐级解锁，适合体测前两个月的快速补强。</p>
+          <div class="plan-meta">
+            <span>每周 3 次 · 35 分钟</span>
+            <div class="plan-actions">
+              <button class="like-btn" data-count="87" aria-label="点赞 宿舍徒手力量">👍 <span>87</span></button>
+              <button class="fav-btn" aria-label="收藏 宿舍徒手力量">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的模块，换个关键词试试，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section" id="schedule" aria-labelledby="schedule-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">十二周节奏</span>
+        <h2 id="schedule-title">周课表与阶段目标</h2>
+        <p>大一精牛榨取的节奏分成四个阶段，每个阶段三周。阶段之间安排一周减量恢复，避免疲劳累积。下表列出每周的主体安排与验收标准，方便新生对照执行。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">大一精牛榨取十二周训练阶段安排表</caption>
+          <thead>
+            <tr>
+              <th scope="col">阶段</th>
+              <th scope="col">周次</th>
+              <th scope="col">训练重点</th>
+              <th scope="col">频率</th>
+              <th scope="col">验收标准</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>适应期</td>
+              <td>第 1–3 周</td>
+              <td>动作技术、呼吸节奏、软组织适应</td>
+              <td>每周 3 练</td>
+              <td>四大复合动作完成标准动作，无代偿</td>
+            </tr>
+            <tr>
+              <td>积累期</td>
+              <td>第 4–6 周</td>
+              <td>训练量爬坡，力量与耐力同步</td>
+              <td>每周 4 练</td>
+              <td>深蹲重量提升 20%，3000 米提速 40 秒</td>
+            </tr>
+            <tr>
+              <td>榨取期</td>
+              <td>第 7–9 周</td>
+              <td>高强度间歇，临界负荷冲击</td>
+              <td>每周 4 练</td>
+              <td>间歇冲刺组数达到 8 组，心率恢复加快</td>
+            </tr>
+            <tr>
+              <td>巩固期</td>
+              <td>第 10–12 周</td>
+              <td>力量维持、核心稳定、体能复测</td>
+              <td>每周 3 练</td>
+              <td>四项底数指标全面超期初，体测全项达标</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-2);font-size:.93rem">减量周安排在第 4、8、12 周之后，训练量降至常规的 60%，重点放在拉伸、睡眠与饮食补足。减量不是偷懒，而是让身体把榨取来的成果真正沉淀下来。</p>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section section-alt" id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">新生案例</span>
+        <h2 id="stories-title">他们这样完成精牛榨取</h2>
+        <p>三个真实的新生训练轨迹，起始底数都不算好，但严格按照精牛计划的节奏走完了十二周。案例只呈现训练与结果，方法可以直接借鉴。</p>
+      </div>
+      <div class="stories">
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=70" alt="大一男生在健身房进行杠铃深蹲力量训练，记录精牛榨取阶段的重量突破" width="700" height="440" loading="lazy">
+          <div class="story-body">
+            <h3>从体测不及格到全项达标</h3>
+            <p>入学体测 3000 米用了 16 分 20 秒，属于不及格区间。前六周只做适应与积累，第七周进入榨取期后配速明显稳定，第十二周复测 13 分 40 秒。</p>
+            <span class="who">专业：土木工程 · 第 1 学期</span>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="女生在宿舍使用弹力带完成徒手力量训练，作为大一精牛榨取的自选模块" width="700" height="440" loading="lazy">
+          <div class="story-body">
+            <h3>宿舍里也能完成的核心计划</h3>
+            <p>没有健身房卡，靠弹力带与一面墙完成全部力量训练。核心稳定后，平板支撑从 40 秒延长到 3 分钟，腰背酸痛随之消失。</p>
+            <span class="who">专业：英语 · 第 1 学期</span>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="大学新生在傍晚操场完成间歇冲刺跑，体现大一精牛榨取的耐力模块" width="700" height="440" loading="lazy">
+          <div class="story-body">
+            <h3>用饮食搭餐顶住高强度课表</h3>
+            <p>训练量上来后胃口反而变差，靠食堂搭餐方案把蛋白质补够，加餐固定在晚自习前。体重下降 3.2 公斤，肌肉线条反而更清晰。</p>
+            <span class="who">专业：临床医学 · 第 1 学期</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于大一精牛榨取的六个疑问</h2>
+        <p>训练前最常被问到的问题集中在这里，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以直接参加大一精牛榨取吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。第一周只做底数评估与动作教学，训练量维持在身体的舒适区间。零基础的新生通常需要多花一到两周适应，计划本身支持调节进度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天课业很满，最少需要投入多少时间？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">每周三练是底线，每次 40 到 60 分钟。如果课表太满，可以把力量训练压缩到 30 分钟，优先保证复合动作组数，核心与恢复模块放到碎片时间完成。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有健身房，只用操场可以吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">完全可以。宿舍徒手力量、间歇冲刺跑与核心训练三个模块都不需要健身房，拉伸与主动恢复在操场角落就能完成。需要器械的只有杠铃基础复合这一项。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练后肌肉酸痛还能继续吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">延迟性酸痛在开始阶段很常见。轻微酸痛可以按计划进行，但要降低强度；如果同一部位疼痛持续超过 72 小时或出现关节刺痛，应立即改为恢复日并降低负荷。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">女生参加大一精牛榨取会不会练得过于粗壮？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不会。本计划的负荷设计与代谢区间以提升力量与耐力为核心，女生参与通常会收获更紧实的体态与更好的耐力表现，想追求粗壮需要专门的增肌周期与更大热量盈余。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">饮食需要买补剂吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不需要。食堂搭餐方案足以覆盖精牛榨取阶段的蛋白与碳水需求。如果确实存在摄入缺口，优先用牛奶、鸡蛋和豆制品补足，不必额外购买昂贵产品。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">开始你的大一精牛榨取</h2>
+          <p>填写信息后，你会在一个工作日内收到十二周训练手册与新生底数评估表。训练营按学期滚动开班，秋季班现已开放报名，名额按年级均衡分配。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label class="sr-only" for="joinEmail">电子邮箱</label>
+          <input id="joinEmail" type="email" placeholder="填写你的邮箱地址" required>
+          <button type="submit">提交报名意向</button>
+          <span class="form-note">我们只发送训练资料，不用于任何营销推送。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>大一精牛榨取</h4>
+        <p>面向大学新生的体能训练品牌，专注精牛计划十二周体系，围绕力量、耐力、核心与恢复四个维度，帮助新生在第一个学期完成体能翻新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#plan">精牛计划介绍</a></li>
+          <li><a href="#training">训练模块筛选</a></li>
+          <li><a href="#schedule">十二周课表</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>训练提示</h4>
+        <p>训练前热身 8 分钟，训练后拉伸 15 分钟。每次榨取都要留出恢复空间，坚持比强度更重要。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大一精牛榨取 · 大学新生体能训练计划</span>
+      <span>关键词：大一精牛榨取 · 新生力量训练 · 精牛计划</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">报名意向已收到</h3>
+    <p id="modalBody" style="color:var(--ink-2);font-size:.93rem"></p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=['plan','training','schedule','stories','faq','join'].map(function(id){return document.getElementById(id);});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)io.observe(s);});
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.getElementById('filterChips');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#planList .plan-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var cat=c.getAttribute('data-cat');
+      var text=(c.getAttribute('data-text')+' '+c.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okQ=(q===''||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    chips.querySelectorAll('.chip').forEach(function(b){b.classList.remove('is-on');});
+    btn.classList.add('is-on');
+    currentCat=btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.getElementById('planList').addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var span=like.querySelector('span');
+      var base=parseInt(like.getAttribute('data-count'),10);
+      var liked=like.classList.toggle('is-liked');
+      span.textContent=liked?base+1:base;
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on=fav.classList.toggle('is-fav');
+      fav.textContent=on?'★ 已收藏':'☆ 收藏';
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 报名表单弹窗 */
+  var modal=document.getElementById('modal');
+  var modalBody=document.getElementById('modalBody');
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('joinEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    modalBody.textContent='已登记 '+email+'，十二周训练手册与底数评估表将在一个工作日内发送至该邮箱，请留意收件箱。';
+    modal.classList.add('show');
+    this.reset();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
